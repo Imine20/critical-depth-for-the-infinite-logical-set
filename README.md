@@ -78,6 +78,12 @@ lake comparator --config comparator.json
 
 The [preflight workflow](.github/workflows/palomar.yml) pins the [Palomar verifier](https://github.com/PalomarRegistry/PalomarSubmission/tree/c18d9ea8e9c24a9e334bc0e6c0900b241162ea92). It requires an authorized operator and a public GitHub commit. A successful mechanical preflight is separate from editorial review and registration. The [Palomar submission page](https://submit.palomar-registry.org/) asks for the public repository, the full commit SHA and `comparator.json`. This project uses the repository root and the default metadata file. See [Palomar's contribution guide](https://github.com/PalomarRegistry/PalomarPolicy/blob/main/CONTRIBUTING.md).
 
+### Public comparison branch
+
+The [comparison branch](https://github.com/Imine20/critical-depth-for-the-infinite-logical-set/tree/palomar-full-20261220) contains the Lean project at its root. The default branch retains the original development. The [workflow runs](https://github.com/Imine20/critical-depth-for-the-infinite-logical-set/actions/workflows/palomar.yml?query=branch%3Apalomar-full-20261220) identify the exact commit tested. Use the full SHA of the tested commit in the submission form.
+
+The maintainer authorized the full mechanical check on this branch. The workflow recognizes the `[palomar-preflight]` marker in the commit message on this branch only. Its manual trigger requires the operator to select the applicable authorization statement.
+
 ## Provenance
 
 * The supplied manuscript is `Submission.tex` by Yimin Lu and Zi-Wen Liu. Its SHA-256 is `271264425ca6183bc31b31bff95952cf4192615321e507daad44ddbd1483cb07`. The manuscript and figures are excluded from the source distribution.
