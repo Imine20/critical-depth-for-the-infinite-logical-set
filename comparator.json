@@ -1,0 +1,38 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "CircuitDepth.finite_evaluation",
+    "CircuitDepth.finite_below_distance",
+    "CircuitDepth.finite_below_bare",
+    "CircuitDepth.bare_threshold",
+    "CircuitDepth.subspace_threshold",
+    "CircuitDepth.exact_generation",
+    "CircuitDepth.single_fault_finiteness",
+    "CircuitDepth.linear_infidelity",
+    "CircuitDepth.fault_window",
+    "CircuitDepth.witness_in_window",
+    "CircuitDepth.first_failure",
+    "CircuitDepth.suppression_bounds",
+    "CircuitDepth.suppression_one",
+    "CircuitDepth.rectangular_lower",
+    "CircuitDepth.square_lower",
+    "CircuitDepth.uniform_upper_rigidity",
+    "CircuitDepth.elongated_thresholds",
+    "CircuitDepth.thirty_seven",
+    "CircuitDepth.square_shor_simultaneous",
+    "CircuitDepth.css_rigidity_and_saturation",
+    "CircuitDepth.css_high_rate",
+    "CircuitDepth.gauge_separation",
+    "CircuitDepth.gauge_delay",
+    "CircuitDepth.delayed_control",
+    "CircuitDepth.delayed_unbounded",
+    "CircuitDepth.delayed_linear",
+    "CircuitDepth.delayed_beyond_log"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

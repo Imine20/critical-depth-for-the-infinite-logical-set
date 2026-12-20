@@ -1,2 +1,2 @@
-# Verification records bind exact file bytes, including line endings.
-* -text
+* text=auto eol=lf
+*.lean text eol=lf

@@ -1,0 +1,34 @@
+name: Palomar mechanical preflight
+
+on:
+  push:
+    branches: [palomar-full-20261220]
+  workflow_dispatch:
+    inputs:
+      relationship:
+        description: Select the statement that describes your authorization
+        type: choice
+        required: true
+        options:
+          - I am a responsible author or maintainer
+          - I have approval from a responsible author or maintainer
+
+permissions:
+  contents: read
+
+jobs:
+  preflight:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.repository == 'Imine20/critical-depth-for-the-infinite-logical-set' &&
+       contains(github.event.head_commit.message, '[palomar-preflight]'))
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@c18d9ea8e9c24a9e334bc0e6c0900b241162ea92
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: "c18d9ea8e9c24a9e334bc0e6c0900b241162ea92"
+      request_id: preflight001
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: >-
+        {"comparator_config_path":"comparator.json","authorization_relationship":${{ toJSON(inputs.relationship || 'I am a responsible author or maintainer') }}}

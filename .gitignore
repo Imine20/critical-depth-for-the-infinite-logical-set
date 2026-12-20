@@ -1,7 +1,8 @@
 .lake/
-.verification/
-*.aux
+*.olean
+*.olean.*
+*.ilean
+*.ir
+*.ir.sig
+*.ndjson
 *.log
-*.out
-*.synctex.gz
-*.toc
